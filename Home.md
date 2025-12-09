@@ -6,7 +6,7 @@ Structured to match L5–L6 Applied Scientist evaluation: ML breadth, ML depth, 
 
 ---
 
-# ⭐️ **PART 1 — MACHINE LEARNING BREADTH**
+# **PART 1 — MACHINE LEARNING BREADTH**
 
 ### **1. Supervised Learning & Bias/Variance**
 
@@ -48,7 +48,7 @@ Important reasoning points:
 
 ---
 
-# ⭐️ **PART 2 — MACHINE LEARNING DEPTH**
+# **PART 2 — MACHINE LEARNING DEPTH**
 
 ### **1. Deep Learning Fundamentals**
 
@@ -85,7 +85,7 @@ Important reasoning points:
 
 ---
 
-# ⭐️ **PART 3 — OPTIMIZATION & OPERATIONS RESEARCH**
+# **PART 3 — OPTIMIZATION & OPERATIONS RESEARCH**
 
 ### **1. MILPs**
 
@@ -123,7 +123,7 @@ Heuristics expected in “solve this quickly” discussions.
 
 ---
 
-# ⭐️ **PART 4 — RFM INTERVIEW NARRATIVE**
+# **PART 4 — RFM INTERVIEW NARRATIVE**
 
 ### **High-Level Pitch (30 seconds)**
 
@@ -144,7 +144,7 @@ Heuristics expected in “solve this quickly” discussions.
 
 ---
 
-# ⭐️ **PART 5 — CODING (PYTHON / ALGORITHMS)**
+# **PART 5 — CODING (PYTHON / ALGORITHMS)**
 
 Expected difficulty: medium-level correctness-focused coding.
 
@@ -171,7 +171,7 @@ Communication and clarity matter more than speed.
 
 ---
 
-# ⭐️ **PART 6 — AMAZON BEHAVIORAL (LP FRAMEWORK)**
+# **PART 6 — AMAZON BEHAVIORAL (LP FRAMEWORK)**
 
 Use STAR with explicit business impact.
 
@@ -188,7 +188,7 @@ Prepare multiple stories per LP.
 
 ---
 
-# ⭐️ **2-WEEK STUDY PLAN**
+#  **2-WEEK STUDY PLAN**
 
 ### **Week 1**
 
