@@ -6,20 +6,20 @@
 
 ---
 
-# 📑 **Table of Contents**
+# 📑 Table of Contents
 
-* [[📌 Bias, Variance, Underfitting, Overfitting](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-bias-variance-underfitting-overfitting)](#📌-bias-variance-underfitting-overfitting)
-* [[📌 Regularization (L1, L2, Dropout)](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-regularization-l1-l2-dropout)](#📌-regularization-l1-l2-dropout)
-* [[📌 Classical Models & Failure Modes](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-classical-models--failure-modes)](#📌-classical-models--failure-modes)
-* [[📌 Evaluation Metrics](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-evaluation-metrics)](#📌-evaluation-metrics)
-* [[📌 Data Leakage](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-data-leakage)](#📌-data-leakage)
-* [[📌 Feature Engineering](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-feature-engineering)](#📌-feature-engineering)
-* [[📌 Handling Imbalanced Data](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-handling-imbalanced-data)](#📌-handling-imbalanced-data)
-* [[📌 Diagnosing Overfitting & Underfitting](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-diagnosing-overfitting--underfitting)](#📌-diagnosing-overfitting--underfitting)
-* [[📌 Debugging ML Models](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-debugging-ml-models)](#📌-debugging-ml-models)
-* [[📌 Train/Val/Test Splits](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-trainvaltest-splits)](#📌-trainvaltest-splits)
-* [[📌 Gradient Issues](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-gradient-issues)](#📌-gradient-issues)
-* [[📌 ML System Failures](https://chatgpt.com/c/6938ab31-f4a0-8324-b2fb-c8e313238b60#%F0%9F%93%8C-ml-system-failures)](#📌-ml-system-failures)
+- [📌 Bias, Variance, Underfitting, Overfitting](#bias-variance-underfitting-overfitting)
+- [📌 Regularization (L1, L2, Dropout)](#regularization-l1-l2-dropout)
+- [📌 Classical Models & Failure Modes](#classical-models--failure-modes)
+- [📌 Evaluation Metrics](#evaluation-metrics)
+- [📌 Data Leakage](#data-leakage)
+- [📌 Feature Engineering](#feature-engineering)
+- [📌 Handling Imbalanced Data](#handling-imbalanced-data)
+- [📌 Diagnosing Overfitting & Underfitting](#diagnosing-overfitting--underfitting)
+- [📌 Debugging ML Models](#debugging-ml-models)
+- [📌 Train/Val/Test Splits](#trainvaltest-splits)
+- [📌 Gradient Issues](#gradient-issues)
+- [📌 ML System Failures](#ml-system-failures)
 
 ---
 
