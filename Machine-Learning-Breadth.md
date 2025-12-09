@@ -8,18 +8,18 @@
 
 # 📑 Table of Contents
 
-- [📌 Bias, Variance, Underfitting, Overfitting](#bias-variance-underfitting-overfitting)
-- [📌 Regularization (L1, L2, Dropout)](#regularization-l1-l2-dropout)
-- [📌 Classical Models & Failure Modes](#classical-models--failure-modes)
-- [📌 Evaluation Metrics](#evaluation-metrics)
-- [📌 Data Leakage](#data-leakage)
-- [📌 Feature Engineering](#feature-engineering)
-- [📌 Handling Imbalanced Data](#handling-imbalanced-data)
-- [📌 Diagnosing Overfitting & Underfitting](#diagnosing-overfitting--underfitting)
-- [📌 Debugging ML Models](#debugging-ml-models)
-- [📌 Train/Val/Test Splits](#trainvaltest-splits)
-- [📌 Gradient Issues](#gradient-issues)
-- [📌 ML System Failures](#ml-system-failures)
+- [📌 Bias, Variance, Underfitting, Overfitting](#-bias-variance-underfitting-overfitting)
+- [📌 Regularization (L1, L2, Dropout)](#-regularization-l1-l2-dropout)
+- [📌 Classical Models & Failure Modes](#-classical-models--failure-modes)
+- [📌 Evaluation Metrics](#-evaluation-metrics)
+- [📌 Data Leakage](#-data-leakage)
+- [📌 Feature Engineering](#-feature-engineering)
+- [📌 Handling Imbalanced Data](#-handling-imbalanced-data)
+- [📌 Diagnosing Overfitting & Underfitting](#-diagnosing-overfitting--underfitting)
+- [📌 Debugging ML Models](#-debugging-ml-models)
+- [📌 Train/Val/Test Splits](#-trainvaltest-splits)
+- [📌 Gradient Issues](#-gradient-issues)
+- [📌 ML System Failures](#-ml-system-failures)
 
 ---
 
